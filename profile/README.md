@@ -1,24 +1,31 @@
 <div align="center">
 <a href="https://www.newmatic.kr/">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/newmatic-studio/.github/main/eba3220cec30853c.png">
-<img src="https://raw.githubusercontent.com/newmatic-studio/.github/main/e11543e1c685cd04.png" alt="NEWMATIC" width="300">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/newmatic-studio/.github/main/newmatic-logo-white-hires.png">
+<img src="https://raw.githubusercontent.com/newmatic-studio/.github/main/newmatic-logo-black-hires.png" alt="NEWMATIC" width="300">
 </picture>
 </a>
 <h2>WE CREATE NEW EXPERIENCES</h2>
-<p><strong>Games · XR Experiences · CG &amp; Realtime Animation</strong></p>
+<p><strong>AI &amp; Everyday Apps · Meta Platform Experiences · XR Content</strong></p>
 <p><a href="https://www.newmatic.kr/">Website</a> · <a href="https://www.newmatic.kr/ko/#projects">Projects</a> · <a href="https://www.youtube.com/@NEWMATIC_Official">YouTube</a> · <a href="https://www.newmatic.kr/ko/contact/contact.php">Contact</a></p>
 </div>
 
 ---
 
-## Worlds to play. Stories to experience.
+## Technology for everyday life. Experiences beyond the screen.
 
-NEWMATIC is a content studio creating games, immersive XR experiences, and animation. From PC and console games to interactive virtual worlds, we bring distinctive ideas, characters, and stories to life.
+NEWMATIC plans and develops AI-powered everyday apps, experiences for Meta platforms, XR content, and games. We connect useful technology with thoughtful design to create new ways to live, interact, and play.
 
-뉴메틱은 게임과 애니메이션을 바탕으로 새로운 경험을 만드는 콘텐츠 스튜디오입니다. PC·콘솔 게임, XR 게임과 콘텐츠, CG·리얼타임 애니메이션을 기획하고 제작합니다.
+뉴메틱은 AI 기반 생활 앱, 메타 플랫폼용 앱, XR 콘텐츠와 게임을 기획·개발하는 기업입니다. 실생활에 도움이 되는 기술과 몰입형 경험을 연결하며, 다양한 신규 앱과 서비스를 제안하고 개발합니다.
 
-## Explore our work
+## What we build
+
+- **AI & everyday apps** — Practical apps and services that bring AI into everyday life. New concepts are being proposed and developed.
+- **Meta platform experiences** — Apps and interactive experiences for Meta's platforms, including Horizon and wearable devices.
+- **XR content** — Immersive experiences, storytelling, and interactive content that connect physical and digital worlds.
+- **Games & digital production** — Original games, CG, and realtime animation that extend our creative and technical capabilities.
+
+## Selected game projects
 
 <table>
 <tr>
@@ -65,7 +72,7 @@ NEWMATIC is a content studio creating games, immersive XR experiences, and anima
 </tr>
 </table>
 
-## Beyond games
+## XR & creative production
 
 **XR experiences**  
 Immersive storytelling and media art, including [Missing Pictures](https://www.newmatic.kr/missingpictures/ko/), [In Dreams](https://www.newmatic.kr/indreams/ko/), and [Healing in the Light](https://www.newmatic.kr/healinginthelight/ko/).
