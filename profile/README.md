@@ -6,7 +6,7 @@
 </picture>
 </a>
 <h2>WE CREATE NEW EXPERIENCES</h2>
-<p><strong>AI &amp; Everyday Apps · Meta Platform Experiences · XR Content</strong></p>
+<p><strong>AI &amp; APPS · XR Content</strong></p>
 <p><a href="https://www.newmatic.kr/">Website</a> · <a href="https://www.newmatic.kr/ko/#projects">Projects</a> · <a href="https://www.youtube.com/@NEWMATIC_Official">YouTube</a> · <a href="https://www.newmatic.kr/ko/contact/contact.php">Contact</a></p>
 </div>
 
@@ -14,14 +14,13 @@
 
 ## Technology for everyday life. Experiences beyond the screen.
 
-NEWMATIC plans and develops AI-powered everyday apps, experiences for Meta platforms, XR content, and games. We connect useful technology with thoughtful design to create new ways to live, interact, and play.
+NEWMATIC plans and develops AI-powered apps, XR content, and games. We connect useful technology with thoughtful design to create new ways to live, interact, and play.
 
-뉴메틱은 AI 기반 생활 앱, 메타 플랫폼용 앱, XR 콘텐츠와 게임을 기획·개발하는 기업입니다. 실생활에 도움이 되는 기술과 몰입형 경험을 연결하며, 다양한 신규 앱과 서비스를 제안하고 개발합니다.
+뉴메틱은 AI 기반 앱, XR 콘텐츠와 게임을 기획·개발하는 기업입니다. 실생활에 도움이 되는 기술과 몰입형 경험을 연결하며, 다양한 신규 앱과 서비스를 제안하고 개발합니다.
 
 ## What we build
 
-- **AI & everyday apps** — Practical apps and services that bring AI into everyday life. New concepts are being proposed and developed.
-- **Meta platform experiences** — Apps and interactive experiences for Meta's platforms, including Horizon and wearable devices.
+- **AI & APPS** — Practical apps and services that bring AI into everyday life. New concepts are being proposed and developed.
 - **XR content** — Immersive experiences, storytelling, and interactive content that connect physical and digital worlds.
 - **Games & digital production** — Original games, CG, and realtime animation that extend our creative and technical capabilities.
 
